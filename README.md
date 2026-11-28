@@ -14,11 +14,12 @@ and Home Assistant integrations.
   reach your daily goals. Currently in testing on Google Play.
 
 ## Selected projects
+- [**Be Focus**](https://github.com/JosefPRajmon/BeFocusApp): Android app (.NET MAUI) that
+  blocks distracting apps until you reach your daily goals
 - [**HA-tng-smart**](https://github.com/JosefPRajmon/HA-tng-smart): custom Home Assistant
   integration for the TnG Smart heat pump
-- [**Be Focus blocker**]([https://github.com/JosefPRajmon/BeFocusApp): .NET MAUI mobile app
 - [**PoznejHrademMaui**](https://github.com/JosefPRajmon/PoznejHrademMaui): .NET MAUI mobile app
-- [**MauiScanner**](https://github.com/JosefPRajmon/MauiScanner): .NET MAUI scanner app
+<!-- - [**MauiScanner**](https://github.com/JosefPRajmon/MauiScanner): .NET MAUI scanner app -->
 
 ## Background
 ~3 years of professional .NET experience: migrating COBOL modules to C# (about one
