@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Josef 👋
 
-<!--
-**JosefPRajmon/JosefPRajmon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+.NET / C# developer from the Czech Republic, specializing in **legacy migrations**:
+COBOL → C# and Xamarin → .NET MAUI. I also build and publish my own Android apps
+and Home Assistant integrations.
 
-Here are some ideas to get you started:
+## What I work with
+- **Languages & frameworks:** C#, .NET, .NET MAUI, ASP.NET Core, Blazor, Entity Framework
+- **Desktop & testing:** WinForms (DevExpress), xUnit
+- **Also:** SQL, REST APIs, PHP/JavaScript, Home Assistant, C++ (3D printer firmware)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+- 📱 **Focus app (.NET MAUI, Android):** limits and blocks apps until you
+  reach your daily goals. Currently in testing on Google Play.
+
+## Selected projects
+- [**HA-tng-smart**](https://github.com/JosefPRajmon/HA-tng-smart): custom Home Assistant
+  integration for the TnG Smart heat pump
+- [**PoznejHrademMaui**](https://github.com/JosefPRajmon/PoznejHrademMaui): .NET MAUI mobile app
+- [**MauiScanner**](https://github.com/JosefPRajmon/MauiScanner): .NET MAUI scanner app
+
+## Background
+~3 years of professional .NET experience: migrating COBOL modules to C# (about one
+per month), converting Xamarin apps to MAUI, and building internal WinForms tools.
+I use AI tools such as Claude to analyze legacy code and speed up onboarding.
+
+## Contact
+📧 rajmon.josef1999@gmail.com
