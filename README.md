@@ -18,6 +18,10 @@ and Home Assistant integrations.
 - [**PoznejHrademMaui**](https://github.com/JosefPRajmon/PoznejHrademMaui): .NET MAUI city app
   for Jindřichův Hradec, built at as4u and published on
   [Google Play](https://play.google.com/store/apps/details?id=cz.as4u.jh_poznejmesto)
+- [**Hydration Tracker (WaterChecker)**](https://github.com/Health-hydratacionCompany/WaterChecker): Android app that
+  calculates your daily hydration needs, tracks drinks (including calories), keeps weight and
+  hydration records, syncs with Health Connect and sends drink reminders. Published on
+  [Google Play](https://play.google.com/store/apps/details?id=com.HealthWaterTech.waterchecker)
 - [**MauiScanner**](): .NET MAUI app for a city-wide
   event where codes were placed around town; it scanned them and sent the data to the
   organizer's system
