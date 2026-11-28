@@ -16,6 +16,7 @@ and Home Assistant integrations.
 ## Selected projects
 - [**HA-tng-smart**](https://github.com/JosefPRajmon/HA-tng-smart): custom Home Assistant
   integration for the TnG Smart heat pump
+- [**Be Focus blocker**]([https://github.com/JosefPRajmon/BeFocusApp): .NET MAUI mobile app
 - [**PoznejHrademMaui**](https://github.com/JosefPRajmon/PoznejHrademMaui): .NET MAUI mobile app
 - [**MauiScanner**](https://github.com/JosefPRajmon/MauiScanner): .NET MAUI scanner app
 
