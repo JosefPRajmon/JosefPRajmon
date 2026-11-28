@@ -9,17 +9,18 @@ and Home Assistant integrations.
 - **Desktop & testing:** WinForms (DevExpress), xUnit
 - **Also:** SQL, REST APIs, PHP/JavaScript, Home Assistant, C++ (3D printer firmware)
 
-## What I'm working on
-- 📱 **Focus app (.NET MAUI, Android):** limits and blocks apps until you
-  reach your daily goals. Currently in testing on Google Play.
 
 ## Selected projects
 - [**Be Focus**](https://github.com/JosefPRajmon/BeFocusApp): Android app (.NET MAUI) that
   blocks distracting apps until you reach your daily goals
 - [**HA-tng-smart**](https://github.com/JosefPRajmon/HA-tng-smart): custom Home Assistant
   integration for the TnG Smart heat pump
-- [**PoznejHrademMaui**](https://github.com/JosefPRajmon/PoznejHrademMaui): .NET MAUI mobile app
-<!-- - [**MauiScanner**](https://github.com/JosefPRajmon/MauiScanner): .NET MAUI scanner app -->
+- [**PoznejHrademMaui**](https://github.com/JosefPRajmon/PoznejHrademMaui): .NET MAUI city app
+  for Jindřichův Hradec, built at as4u and published on
+  [Google Play](https://play.google.com/store/apps/details?id=cz.as4u.jh_poznejmesto)
+- [**MauiScanner**](): .NET MAUI app for a city-wide
+  event where codes were placed around town; it scanned them and sent the data to the
+  organizer's system
 
 ## Background
 ~3 years of professional .NET experience: migrating COBOL modules to C# (about one
